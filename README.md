@@ -6,6 +6,6 @@
 - This environment is with the added texture to the imported environment.
 
 **How to Use:**
-Clone this repository to your local machine:
-Open the folder Change_env in Unreal Engine 5.5.
-Build and launch the project in VR preview mode or deploy to Meta Quest 3 for testing.
+- Clone this repository to your local machine:
+- Open the folder Change_env in Unreal Engine 5.5.
+- Build and launch the project in VR preview mode or deploy to Meta Quest 3 for testing.
